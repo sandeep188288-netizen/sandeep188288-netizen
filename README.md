@@ -1,7 +1,12 @@
+<h1 align="center">
+  <a href="https://github.com/sandeep188288-netizen">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=30&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&repeat=true&width=850&height=70&lines=Hi+%F0%9F%91%8B%2C+I'm+Sandeep+Kushwaha;Generative+AI+Developer;Machine+Learning+Enthusiast;RAG+%26+LLM+Application+Developer;Java+%26+DSA+Enthusiast" alt="Typing SVG" />
+  </a>
+</h1>
 
-<h1 align="center">Hi 👋, I'm Sandeep Kushwaha</h1>
-
-<h3 align="center">B.Tech AI & ML Student | Aspiring Data Scientist | Java & Data Structures and Algorithms (DSA)</h3>
+<h3 align="center">
+  B.Tech AI & ML Student | Generative AI | Machine Learning | RAG & LLMs | Java & DSA
+</h3>
 
 <p align="center">
   I enjoy exploring data, building machine learning projects, and solving problems with Java.
