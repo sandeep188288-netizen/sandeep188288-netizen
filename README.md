@@ -40,44 +40,56 @@
 - 📫 Reach me at **[sandeep188288@gmail.com](mailto:sandeep188288@gmail.com)**.
 
 ---
-
 ## 🚀 Featured Projects
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🤖 Fake Job Post Detector</h3>
-      <p>A machine learning application that predicts whether a job posting is real or fraudulent. It uses an XGBoost model with a FastAPI backend and a web interface.</p>
-      <p><strong>Tech:</strong> Python · XGBoost · Scikit-learn · FastAPI · Docker</p>
-      <a href="https://github.com/sandeep188288-netizen/Fake_job_predictor">View Repository →</a>
+      <h3>🕰️ TimeTrace AI</h3>
+      <p>A hybrid RAG and GraphRAG research assistant for analyzing historical economic events, monetary policies, and financial trends with source-grounded responses.</p>
+      <p><strong>Tech:</strong> Python · RAG · GraphRAG · Pinecone · Neo4j · FastAPI · LLMs</p>
+      <a href="https://github.com/sandeep188288-netizen?tab=repositories">View Projects →</a>
     </td>
     <td width="50%" valign="top">
-      <h3>🎓 Placement Prediction System</h3>
-      <p>A machine learning web application that predicts student placement outcomes from student-related information. Deployed on Render.</p>
-      <p><strong>Tech:</strong> Python · Machine Learning · FastAPI · Pandas · NumPy</p>
-      <a href="https://github.com/sandeep188288-netizen/ML_model-Placement_prediction-">Repository</a> ·
-      <a href="https://ml-model-placement-prediction-4.onrender.com/">Live Demo</a>
+      <h3>📊 Union Budget 2026–27 Research Desk</h3>
+      <p>A table-aware, voice-enabled RAG assistant for analyzing India's Union Budget across 206 pages of official government documents with citation-verified responses.</p>
+      <p><strong>Tech:</strong> LangGraph · ChromaDB · Hugging Face · Groq · FastAPI · React · Tailwind CSS</p>
+      <a href="https://github.com/sandeep188288-netizen/union_budget_rag">View Repository →</a>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>🔍 Quora Duplicate Question Detection</h3>
-      <p>An NLP and machine learning project that identifies whether two Quora questions have the same meaning, with text preprocessing and feature engineering.</p>
-      <p><strong>Tech:</strong> Python · NLP · Scikit-learn · CountVectorizer · Streamlit</p>
-      <a href="https://github.com/sandeep188288-netizen/nlp_proj01">View Repository →</a>
+      <h3>💬 Generative AI Chatbot</h3>
+      <p>An intelligent conversational AI assistant with automatic tool calling and real-time web search for dynamic and context-aware responses.</p>
+      <p><strong>Tech:</strong> Python · LangChain · Groq · Tavily · Streamlit · LLMs</p>
+      <a href="https://github.com/sandeep188288-netizen/chatbot1-genAI">Repository</a> ·
+      <a href="https://chatbot1-genai-x49e6xyrwosfyyhacsxeb6.streamlit.app/">Live Demo</a>
     </td>
     <td width="50%" valign="top">
-      <h3>☕ Java DSA Practice</h3>
-      <p>Java notes and problem-solving practice covering data structures, algorithms, and LeetCode questions.</p>
-      <p><strong>Tech:</strong> Java · Data Structures · Algorithms</p>
-      <a href="https://github.com/sandeep188288-netizen/DSA-JAVA-intelliJ">Java DSA Notes</a> ·
-      <a href="https://github.com/sandeep188288-netizen/leetcode-DSA">LeetCode Solutions</a>
+      <h3>🤖 Fake Job Post Detector</h3>
+      <p>An NLP and machine learning application that detects fraudulent job postings using text preprocessing, feature engineering, and predictive modeling.</p>
+      <p><strong>Tech:</strong> Python · NLP · XGBoost · Scikit-learn · FastAPI · Docker</p>
+      <a href="https://github.com/sandeep188288-netizen/Fake_job_predictor">View Repository →</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🎓 Placement Prediction System</h3>
+      <p>A machine learning web application that predicts student placement outcomes based on academic and student-related information.</p>
+      <p><strong>Tech:</strong> Python · Machine Learning · FastAPI · Pandas · NumPy</p>
+      <a href="https://github.com/sandeep188288-netizen/ML_model-Placement_prediction-">Repository</a> ·
+      <a href="https://ml-model-placement-prediction-4.onrender.com/">Live Demo</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🔍 Quora Duplicate Question Detection</h3>
+      <p>An NLP-based machine learning application that identifies semantically similar questions using text preprocessing and feature engineering.</p>
+      <p><strong>Tech:</strong> Python · NLP · Scikit-learn · CountVectorizer · Streamlit</p>
+      <a href="https://github.com/sandeep188288-netizen/nlp_proj01">View Repository →</a>
     </td>
   </tr>
 </table>
 
 ---
-
 ## 🛠️ Tech Stack
 
 ### Programming
