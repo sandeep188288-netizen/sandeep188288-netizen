@@ -3,7 +3,7 @@
 <img src="./assets/profile-hero.svg" width="100%" alt="Colorful profile banner for Sandeep Kushwaha"/>
 
 <a href="https://readme-typing-svg.demolab.com">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=2800&pause=900&color=FFE66D&center=true&vCenter=true&repeat=true&width=850&height=50&lines=Generative+AI+Enthusiast;Machine+Learning+Developer;RAG+%26+LLM+Application+Builder;Java+%26+DSA+Learner" alt="Animated role text"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=2800&pause=900&color=FFE66D&center=true&vCenter=true&repeat=true&width=850&height=50&lines=Generative+AI+Enthusiast;Deep+Learning+Enthusiast;Machine+Learning+Developer;RAG+%26+LLM+Application+Builder;Java+%26+DSA+Learner" alt="Animated role text"/>
 </a>
 
 <a href="https://github.com/sandeep188288-netizen"><img src="https://img.shields.io/badge/GitHub-Explore%20Repositories-8B5CF6?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
