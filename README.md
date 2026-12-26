@@ -1,9 +1,9 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,45:1D4ED8,100:06B6D4&height=210&section=header&text=Sandeep%20Kushwaha&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Machine%20Learning%20Enthusiast&descAlignY=59&descSize=19" width="100%" alt="Sandeep Kushwaha profile banner"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff4d6d,22:9b5de5,48:4361ee,72:00bbf9,100:00f5d4&height=235&section=header&text=Sandeep%20Kushwaha&fontSize=48&fontColor=ffffff&animation=twinkling&fontAlignY=35&desc=Machine%20Learning%20%7C%20Generative%20AI%20%7C%20Java%20DSA&descAlignY=58&descSize=18" width="100%" alt="Sandeep Kushwaha profile banner"/>
 
 <a href="https://github.com/sandeep188288-netizen">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&repeat=true&width=850&height=55&lines=Hi+%F0%9F%91%8B%2C+I'm+Sandeep+Kushwaha;Generative+AI+Developer;Machine+Learning+Enthusiast;RAG+%26+LLM+Application+Developer;Java+%26+DSA+Enthusiast" alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=3000&pause=1000&color=FFE66D&center=true&vCenter=true&repeat=true&width=850&height=55&lines=Hi+%F0%9F%91%8B%2C+I'm+Sandeep+Kushwaha;Generative+AI+Developer;Machine+Learning+Enthusiast;RAG+%26+LLM+Application+Developer;Java+%26+DSA+Enthusiast" alt="Typing SVG"/>
 </a>
 
 <h3>B.Tech AI & ML Student&nbsp; | &nbsp;Generative AI&nbsp; | &nbsp;Machine Learning&nbsp; | &nbsp;RAG & LLMs&nbsp; | &nbsp;Java & DSA</h3>
@@ -18,7 +18,7 @@
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=sandeep188288-netizen&label=PROFILE%20VIEWS&color=2563eb&style=for-the-badge" alt="Profile views"/>
+<img src="https://komarev.com/ghpvc/?username=sandeep188288-netizen&label=PROFILE%20VIEWS&color=9b5de5&style=for-the-badge" alt="Profile views"/>
 
 </div>
 
