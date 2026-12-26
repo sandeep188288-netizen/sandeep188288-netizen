@@ -1,43 +1,58 @@
-<h1 align="center">
-  <a href="https://github.com/sandeep188288-netizen">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=30&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&repeat=true&width=850&height=70&lines=Hi+%F0%9F%91%8B%2C+I'm+Sandeep+Kushwaha;Generative+AI+Developer;Machine+Learning+Enthusiast;RAG+%26+LLM+Application+Developer;Java+%26+DSA+Enthusiast" alt="Typing SVG" />
-  </a>
-</h1>
+<div align="center">
 
-<h3 align="center">
-  B.Tech AI & ML Student | Generative AI | Machine Learning | RAG & LLMs | Java & DSA
-</h3>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,45:1D4ED8,100:06B6D4&height=210&section=header&text=Sandeep%20Kushwaha&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Machine%20Learning%20Enthusiast&descAlignY=59&descSize=19" width="100%" alt="Sandeep Kushwaha profile banner"/>
 
-<p align="center">
-  I enjoy exploring data, building machine learning projects, and solving problems with Java.
-</p>
+<a href="https://github.com/sandeep188288-netizen">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&repeat=true&width=850&height=55&lines=Hi+%F0%9F%91%8B%2C+I'm+Sandeep+Kushwaha;Generative+AI+Developer;Machine+Learning+Enthusiast;RAG+%26+LLM+Application+Developer;Java+%26+DSA+Enthusiast" alt="Typing SVG"/>
+</a>
 
-<p align="center">
-  <a href="https://github.com/sandeep188288-netizen">
-    <img src="https://img.shields.io/badge/GitHub-sandeep188288--netizen-181717?style=for-the-badge&logo=github" alt="GitHub"/>
-  </a>
-  <a href="mailto:sandeep188288@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-  </a>
-  <a href="https://www.linkedin.com/in/sandeep-kushwaha-266447379/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-</p>
+<h3>B.Tech AI & ML Student&nbsp; | &nbsp;Generative AI&nbsp; | &nbsp;Machine Learning&nbsp; | &nbsp;RAG & LLMs&nbsp; | &nbsp;Java & DSA</h3>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=sandeep188288-netizen&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile views"/>
-</p>
+<p>I enjoy exploring data, building machine learning projects, and solving problems with Java.</p>
+
+<a href="https://github.com/sandeep188288-netizen"><img src="https://img.shields.io/badge/GitHub-sandeep188288--netizen-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+&nbsp;
+<a href="mailto:sandeep188288@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+&nbsp;
+<a href="https://www.linkedin.com/in/sandeep-kushwaha-266447379/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+
+<br/>
+
+<img src="https://komarev.com/ghpvc/?username=sandeep188288-netizen&label=PROFILE%20VIEWS&color=2563eb&style=for-the-badge" alt="Profile views"/>
+
+</div>
 
 ---
 
 ## 👨‍💻 About Me
 
-- 🎓 Pursuing **B.Tech in Artificial Intelligence & Machine Learning** at Lakshmi Narain College of Technology, Bhopal.
-- 📊 Interested in **Data Science, Machine Learning, data analysis, and building practical applications**.
-- ☕ Practising **Data Structures and Algorithms using Java**.
-- 🌱 Currently exploring **Generative AI** and strengthening my machine learning knowledge.
-- 💬 Ask me about **Python, Data Science, Machine Learning, SQL, Java, and DSA**.
-- 📫 Reach me at **[sandeep188288@gmail.com](mailto:sandeep188288@gmail.com)**.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      🎓 <b>Pursuing B.Tech in Artificial Intelligence & Machine Learning</b><br/>
+      at Lakshmi Narain College of Technology, Bhopal.
+    </td>
+    <td width="50%" valign="top">
+      📊 Interested in <b>Data Science, Machine Learning, data analysis, and building practical applications</b>.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      ☕ Practising <b>Data Structures and Algorithms using Java</b>.
+    </td>
+    <td width="50%" valign="top">
+      🌱 Currently exploring <b>Generative AI</b> and strengthening my machine learning knowledge.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      💬 Ask me about <b>Python, Data Science, Machine Learning, SQL, Java, and DSA</b>.
+    </td>
+    <td width="50%" valign="top">
+      📫 Reach me at <b><a href="mailto:sandeep188288@gmail.com">sandeep188288@gmail.com</a></b>.
+    </td>
+  </tr>
+</table>
 
 ---
 ## 🚀 Featured Projects
