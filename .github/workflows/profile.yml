@@ -1,0 +1,43 @@
+name: Refresh animated profile city and fish
+
+on:
+  schedule:
+    - cron: "30 0 * * *" # 06:00 IST daily
+  workflow_dispatch:
+  push:
+    paths:
+      - ".github/workflows/profile.yml"
+      - "scripts/**"
+      - "profile.json"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: animated-profile
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Generate 3D contribution city
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/city.py "${{ github.repository_owner }}" profile/city-3d.svg --accent "#d7ff3c"
+      - name: Generate contribution fish tank
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/fish.py "${{ github.repository_owner }}" profile/fish.svg
+      - name: Commit refreshed visuals
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add profile/city-3d.svg profile/fish.svg
+          if git diff --cached --quiet; then
+            echo "Visuals are already current."
+          else
+            git commit -m "chore: refresh contribution city and fish"
+            git push
+          fi
