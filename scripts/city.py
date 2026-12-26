@@ -72,6 +72,7 @@ def fetch(login, token):
     peak = max(days, key=lambda d: d["contributionCount"])
     return {
         "name": user["name"] or user["login"],
+        "login": user["login"],
         "weeks": weeks, "days": days,
         "total": cc["contributionCalendar"]["totalContributions"],
         "commits": cc["totalCommitContributions"],
@@ -238,6 +239,41 @@ def render(d):
     return "".join(o)
 
 
+def render_momentum(d):
+    """Responsive monthly contribution trend from the real contribution calendar."""
+    from collections import defaultdict
+    monthly = defaultdict(int)
+    for day in d["days"]:
+        month = day["date"][:7]
+        monthly[month] += day["contributionCount"]
+    keys = sorted(monthly)[-12:]
+    values = [monthly[k] for k in keys]
+    W, H = 1480, 390
+    left, right, top, bottom = 88, 48, 76, 292
+    maxv = max(values or [1]) or 1
+    step = (W-left-right) / max(1, len(values)-1)
+    coords = [(left+i*step, bottom-(v/maxv)*(bottom-top)) for i,v in enumerate(values)]
+    line = " ".join(f"{x:.1f},{y:.1f}" for x,y in coords)
+    area = f"{left},{bottom} " + line + f" {coords[-1][0]:.1f},{bottom}"
+    out = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="Monthly GitHub contribution trend for {d["login"]}">',
+           '<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#171d4c"/><stop offset="1" stop-color="#080d20"/></linearGradient><linearGradient id="fill" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#d7ff3c" stop-opacity=".38"/><stop offset="1" stop-color="#d7ff3c" stop-opacity="0"/></linearGradient></defs>',
+           f'<rect width="{W}" height="{H}" rx="22" fill="url(#bg)"/>',
+           f'<text x="48" y="42" fill="#d7ff3c" font-family="monospace" font-size="16">~/contribution-momentum</text>',
+           f'<text x="{W-48}" y="42" text-anchor="end" fill="#9aa8ce" font-family="monospace" font-size="13">LAST 12 MONTHS · REAL CONTRIBUTIONS</text>',
+           f'<text x="48" y="98" fill="#fff" font-family="sans-serif" font-size="28" font-weight="700">{sum(values):,} contributions</text>',
+           f'<polygon points="{area}" fill="url(#fill)"/>',
+           f'<polyline points="{line}" fill="none" stroke="#d7ff3c" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>']
+    for i, ((x,y), key, val) in enumerate(zip(coords, keys, values)):
+        out.append(f'<line x1="{x:.1f}" y1="{top}" x2="{x:.1f}" y2="{bottom}" stroke="#fff" stroke-opacity=".08" stroke-dasharray="3 8"/>')
+        out.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="7" fill="#d7ff3c" stroke="#fff" stroke-width="2"/>')
+        label = dt.datetime.strptime(key, "%Y-%m").strftime("%b %y")
+        out.append(f'<text x="{x:.1f}" y="330" text-anchor="middle" fill="#b8c4df" font-family="sans-serif" font-size="14">{label}</text>')
+        out.append(f'<text x="{x:.1f}" y="{max(124,y-16):.1f}" text-anchor="middle" fill="#fff" font-family="monospace" font-size="12">{val}</text>')
+    out.append(f'<text x="48" y="370" fill="#7482a8" font-family="monospace" font-size="11">Generated from GitHub contribution calendar · updated {dt.date.today():%d %b %Y}</text>')
+    out.append("</svg>")
+    return "".join(out)
+
+
 if __name__ == "__main__":
     args = sys.argv[1:]
     if "--accent" in args:
@@ -249,6 +285,10 @@ if __name__ == "__main__":
     if not token:
         raise SystemExit("Set GITHUB_TOKEN")
     os.makedirs(os.path.dirname(out) or ".", exist_ok=True)
-    with open(out, "w") as f:
-        f.write(render(fetch(login, token)))
-    print(f"wrote {out}")
+    data = fetch(login, token)
+    with open(out, "w", encoding="utf-8") as f:
+        f.write(render(data))
+    momentum_out = os.path.join(os.path.dirname(out) or ".", "momentum.svg")
+    with open(momentum_out, "w", encoding="utf-8") as f:
+        f.write(render_momentum(data))
+    print(f"wrote {out} and {momentum_out}")
