@@ -1,119 +1,200 @@
-<!-- Sandeep Kushwaha | GitHub Profile -->
+<h1 align="center">
+  <a href="https://github.com/sandeep188288-netizen">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=30&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&repeat=true&width=850&height=70&lines=Hi+%F0%9F%91%8B%2C+I'm+Sandeep+Kushwaha;Generative+AI+Developer;Machine+Learning+Enthusiast;RAG+%26+LLM+Application+Developer;Java+%26+DSA+Enthusiast" alt="Typing SVG" />
+  </a>
+</h1>
+
+<h3 align="center">
+  B.Tech AI & ML Student | Generative AI | Machine Learning | RAG & LLMs | Java & DSA
+</h3>
 
 <p align="center">
-  <img src="./assets/hero.svg" width="100%" alt="Sandeep Kushwaha — Software Developer, AI and ML, Java and DSA"/>
+  I enjoy exploring data, building machine learning projects, and solving problems with Java.
 </p>
 
 <p align="center">
-  <a href="https://github.com/sandeep188288-netizen"><img src="https://img.shields.io/badge/GitHub-sandeep188288--netizen-181717?style=for-the-badge&logo=github" alt="GitHub"/></a>
-  <a href="mailto:sandeep188288@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-  <a href="https://www.linkedin.com/in/sandeep-kushwaha-266447379/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <img src="https://komarev.com/ghpvc/?username=sandeep188288-netizen&label=Profile%20Views&color=d7ff3c&style=flat" alt="Profile views"/>
+  <a href="https://github.com/sandeep188288-netizen">
+    <img src="https://img.shields.io/badge/GitHub-sandeep188288--netizen-181717?style=for-the-badge&logo=github" alt="GitHub"/>
+  </a>
+  <a href="mailto:sandeep188288@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
+  <a href="https://www.linkedin.com/in/sandeep-kushwaha-266447379/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=sandeep188288-netizen&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile views"/>
 </p>
 
 ---
 
 ## 👨‍💻 About Me
 
-- 🎓 B.Tech CSE (AI & ML) student at **Lakshmi Narain College of Technology, Bhopal** (2024–2028).
-- 💻 Career goal: **Software Development Engineer (SDE)**.
+- 🎓 Pursuing **B.Tech in Artificial Intelligence & Machine Learning** at Lakshmi Narain College of Technology, Bhopal.
+- 📊 Interested in **Data Science, Machine Learning, data analysis, and building practical applications**.
 - ☕ Practising **Data Structures and Algorithms using Java**.
-- 🤖 Building projects in **Generative AI, RAG, GraphRAG and Machine Learning**.
-- 📊 Interested in **Data Science, NLP and practical problem-solving**.
-- 🌱 Currently strengthening DSA, backend development and AI engineering.
-- 📫 **[sandeep188288@gmail.com](mailto:sandeep188288@gmail.com)**.
+- 🌱 Currently exploring **Generative AI** and strengthening my machine learning knowledge.
+- 💬 Ask me about **Python, Data Science, Machine Learning, SQL, Java, and DSA**.
+- 📫 Reach me at **[sandeep188288@gmail.com](mailto:sandeep188288@gmail.com)**.
 
 ---
-
 ## 🚀 Featured Projects
 
-| Project | Description | Tech / Links |
-|---|---|---|
-| 🕰️ **TimeTrace AI** | Hybrid RAG + GraphRAG research assistant for historical economic events, monetary policy and financial trends with source-grounded answers. | Python · RAG · GraphRAG · Pinecone · Neo4j · FastAPI · LLMs · [Repository list](https://github.com/sandeep188288-netizen?tab=repositories) |
-| 📊 **Union Budget 2026–27 Research Desk** | Table-aware, voice-enabled RAG assistant for India's Union Budget using 206 pages of official government documents and citation-verified answers. | LangGraph · ChromaDB · Hugging Face · Groq · FastAPI · React · Tailwind · [GitHub](https://github.com/sandeep188288-netizen/union_budget_rag) |
-| 💬 **Generative AI Chatbot** | Chatbot with tool calling, conversation history and real-time web search. | Python · LangChain · Groq · Tavily · Streamlit · [GitHub](https://github.com/sandeep188288-netizen/chatbot1-genAI) · [Live Demo](https://chatbot1-genai-x49e6xyrwosfyyhacsxeb6.streamlit.app/) |
-| 🛡️ **Fake Job Post Detector** | NLP/ML application that detects potentially fraudulent job postings. | Python · NLP · XGBoost · scikit-learn · FastAPI · Docker · [GitHub](https://github.com/sandeep188288-netizen/Fake_job_predictor) |
-| 🎓 **Placement Prediction System** | ML web app that predicts student placement outcomes from academic and student information. | Python · ML · FastAPI · Pandas · NumPy · [GitHub](https://github.com/sandeep188288-netizen/ML_model-Placement_prediction-) · [Live Demo](https://ml-model-placement-prediction-4.onrender.com/) |
-| 🔍 **Quora Duplicate Question Detection** | NLP project that detects semantically similar questions using text preprocessing and feature engineering. | Python · NLP · scikit-learn · CountVectorizer · Streamlit · [GitHub](https://github.com/sandeep188288-netizen/nlp_proj01) |
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🕰️ TimeTrace AI</h3>
+      <p>A hybrid RAG and GraphRAG research assistant for analyzing historical economic events, monetary policies, and financial trends with source-grounded responses.</p>
+      <p><strong>Tech:</strong> Python · RAG · GraphRAG · Pinecone · Neo4j · FastAPI · LLMs</p>
+      <a href="https://github.com/sandeep188288-netizen?tab=repositories">View Projects →</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>📊 Union Budget 2026–27 Research Desk</h3>
+      <p>A table-aware, voice-enabled RAG assistant for analyzing India's Union Budget across 206 pages of official government documents with citation-verified responses.</p>
+      <p><strong>Tech:</strong> LangGraph · ChromaDB · Hugging Face · Groq · FastAPI · React · Tailwind CSS</p>
+      <a href="https://github.com/sandeep188288-netizen/union_budget_rag">View Repository →</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>💬 Generative AI Chatbot</h3>
+      <p>An intelligent conversational AI assistant with automatic tool calling and real-time web search for dynamic and context-aware responses.</p>
+      <p><strong>Tech:</strong> Python · LangChain · Groq · Tavily · Streamlit · LLMs</p>
+      <a href="https://github.com/sandeep188288-netizen/chatbot1-genAI">Repository</a> ·
+      <a href="https://chatbot1-genai-x49e6xyrwosfyyhacsxeb6.streamlit.app/">Live Demo</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🤖 Fake Job Post Detector</h3>
+      <p>An NLP and machine learning application that detects fraudulent job postings using text preprocessing, feature engineering, and predictive modeling.</p>
+      <p><strong>Tech:</strong> Python · NLP · XGBoost · Scikit-learn · FastAPI · Docker</p>
+      <a href="https://github.com/sandeep188288-netizen/Fake_job_predictor">View Repository →</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🎓 Placement Prediction System</h3>
+      <p>A machine learning web application that predicts student placement outcomes based on academic and student-related information.</p>
+      <p><strong>Tech:</strong> Python · Machine Learning · FastAPI · Pandas · NumPy</p>
+      <a href="https://github.com/sandeep188288-netizen/ML_model-Placement_prediction-">Repository</a> ·
+      <a href="https://ml-model-placement-prediction-4.onrender.com/">Live Demo</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🔍 Quora Duplicate Question Detection</h3>
+      <p>An NLP-based machine learning application that identifies semantically similar questions using text preprocessing and feature engineering.</p>
+      <p><strong>Tech:</strong> Python · NLP · Scikit-learn · CountVectorizer · Streamlit</p>
+      <a href="https://github.com/sandeep188288-netizen/nlp_proj01">View Repository →</a>
+    </td>
+  </tr>
+</table>
 
 ---
-
 ## 🛠️ Tech Stack
 
-<p align="center"><img src="./assets/stack.svg" width="100%" alt="My technology stack"/></p>
-
-- **Programming:** Java · Python · SQL
-- **Data Science & ML:** NumPy · Pandas · Matplotlib · Seaborn · scikit-learn · XGBoost
-- **Development:** FastAPI · Streamlit · PostgreSQL · Git · GitHub · Docker
-- **Core Interests:** Data Science · Machine Learning · Deep Learning · GenAI · NLP · Java DSA
-
----
-
-## 🌆 GitHub Contribution City
-
-<p align="center">
-  <img src="./profile/city-3d.svg" width="100%" alt="Animated 3D city built from my GitHub contributions over the last 12 months"/>
+### Programming
+<p>
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java"/>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL"/>
 </p>
 
-## 🐟 The Contribution Fish Tank
-
-<p align="center">
-  <img src="./profile/fish.svg" width="100%" alt="Animated fish tank: fish eats only empty days in my GitHub contribution calendar"/>
+### Data Science & Machine Learning
+<p>
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"/>
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"/>
+  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white" alt="Matplotlib"/>
+  <img src="https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge&logo=python&logoColor=white" alt="Seaborn"/>
+  <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Scikit-learn"/>
+  <img src="https://img.shields.io/badge/XGBoost-EC6B23?style=for-the-badge&logoColor=white" alt="XGBoost"/>
 </p>
 
-*Both visuals are generated from GitHub's real contribution calendar. Each city building represents a day, and taller buildings mean more contributions. The fish snacks on empty-day dots; days with contributions are left untouched. GitHub Actions refreshes the visuals daily.*
+### Development & Tools
+<p>
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI"/>
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit"/>
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/>
+</p>
+
+### Areas of Interest
+`Data Science` · `Machine Learning` · `Deep Learning` · `Generative AI` · `Natural Language Processing` · `Java DSA`
 
 ---
 
 ## 📊 GitHub Analytics
 
+<!-- These SVG cards are generated and refreshed by the GitHub Actions workflow in .github/workflows/profile-cards.yml. -->
+
 ### Profile Overview
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/overview.dark.svg"/>
-  <img alt="GitHub profile overview" src="./assets/overview.light.svg" width="100%"/>
+  <img alt="GitHub profile overview: repositories, stars, contributions and activity" src="./assets/overview.light.svg" width="100%"/>
 </picture>
 
 ### Contribution Activity & Streak
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions.dark.svg"/>
-  <img alt="Contribution calendar and streak" src="./assets/contributions.light.svg" width="100%"/>
-</picture>
+<p align="center">
+  <img src="./profile/city-3d.svg" width="100%" alt="Animated 3D contribution city generated from my real GitHub contribution history"/>
+</p>
 
 ### Contribution Trend
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/momentum.dark.svg"/>
-  <img alt="Contribution trend" src="./assets/momentum.light.svg" width="100%"/>
+  <img alt="GitHub contribution activity trend" src="./assets/momentum.light.svg" width="100%"/>
 </picture>
 
 ### Commit Activity
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/cadence.dark.svg"/>
-  <img alt="Commit activity" src="./assets/cadence.light.svg" width="100%"/>
+  <img alt="Commit activity by day and time" src="./assets/cadence.light.svg" width="100%"/>
 </picture>
+
+<p align="center">
+  <img src="./profile/fish.svg" width="100%" alt="Animated fish swimming through the GitHub contribution calendar and eating only empty days"/>
+</p>
 
 ### Top Repositories
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/repositories.dark.svg"/>
-  <img alt="Top repositories" src="./assets/repositories.light.svg" width="100%"/>
+  <img alt="Most active repositories" src="./assets/repositories.light.svg" width="100%"/>
 </picture>
 
 ### Most Used Languages
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/languages.dark.svg"/>
-  <img alt="Most used programming languages" src="./assets/languages.light.svg" width="100%"/>
+  <img alt="Programming language distribution" src="./assets/languages.light.svg" width="100%"/>
 </picture>
 
 ---
 
 ## 🌐 Connect With Me
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/sandeep-kushwaha-266447379/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="https://leetcode.com/u/Sandeep_kushwaha1107/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/></a>
-  <a href="https://www.geeksforgeeks.org/profile/sandeep1107"><img src="https://img.shields.io/badge/GeeksforGeeks-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white" alt="GeeksforGeeks"/></a>
-  <a href="https://www.kaggle.com/sandeepkushwaha11"><img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle"/></a>
-  <a href="https://www.hackerrank.com/profile/sandeep188288"><img src="https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white" alt="HackerRank"/></a>
-  <a href="https://twitter.com/sandeepkus93581"><img src="https://img.shields.io/badge/X / Twitter-000000?style=for-the-badge&logo=x&logoColor=white" alt="X / Twitter"/></a>
+<p>
+  <a href="https://www.linkedin.com/in/sandeep-kushwaha-266447379/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="https://leetcode.com/u/Sandeep_kushwaha1107/">
+    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/>
+  </a>
+  <a href="https://www.geeksforgeeks.org/profile/sandeep1107">
+    <img src="https://img.shields.io/badge/GeeksforGeeks-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white" alt="GeeksforGeeks"/>
+  </a>
+  <a href="https://www.kaggle.com/sandeepkushwaha11">
+    <img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle"/>
+  </a>
+  <a href="https://www.hackerrank.com/profile/sandeep188288">
+    <img src="https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white" alt="HackerRank"/>
+  </a>
+  <a href="https://twitter.com/sandeepkus93581">
+    <img src="https://img.shields.io/badge/Twitter-000000?style=for-the-badge&logo=x&logoColor=white" alt="Twitter"/>
+  </a>
 </p>
 
-<p align="center"><b>Thanks for visiting my profile! 😊</b><br/>Feel free to explore my repositories and connect with me.</p>
+---
+
+<p align="center">
+  <b>Thanks for visiting my profile! 😊</b><br/>
+  Feel free to explore my repositories and connect with me.
+</p>
