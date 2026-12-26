@@ -5,7 +5,6 @@ import os
 import sys
 from city import fetch
 
-
 PITCH, CELL, GX, GY = 18, 13, 34, 72
 SPEED = 95.0
 
@@ -21,25 +20,25 @@ def render(data):
     days = []
     for col, week in enumerate(weeks):
         for day in week["contributionDays"]:
-            row, count = day["weekday"], day["contributionCount"]
-            days.append((col, row, count))
+            days.append((col, day["weekday"], day["contributionCount"]))
     empty = [(c, r) for c, r, n in days if n == 0]
     active = len(days) - len(empty)
-    maximum = max((d["contributionCount"] for d in data["days"]), default=1) or 1
+
     def center(point):
         c, r = point
-        return GX + c*PITCH + CELL/2, GY + r*PITCH + CELL/2
-    points = [(-35.0, GY + 3*PITCH + CELL/2)] + [center(p) for p in empty]
-    points.append((width+35.0, points[-1][1]))
+        return GX + c * PITCH + CELL / 2, GY + r * PITCH + CELL / 2
+
+    points = [(-35.0, GY + 3 * PITCH + CELL / 2)] + [center(p) for p in empty]
+    points.append((width + 35.0, points[-1][1]))
     cumulative = [0.0]
-    for a,b in zip(points, points[1:]):
-        cumulative.append(cumulative[-1] + math.dist(a,b))
+    for a, b in zip(points, points[1:]):
+        cumulative.append(cumulative[-1] + math.dist(a, b))
     total = cumulative[-1] or 1
-    duration = max(35, total/SPEED)
-    path = "M" + " L".join(f"{x:.1f} {y:.1f}" for x,y in points)
-    foods = {}
-    for i,p in enumerate(empty):
-        foods[p] = min(.95, cumulative[i+1]/total)
+    duration = max(35, total / SPEED)
+    path = "M" + " L".join(f"{x:.1f} {y:.1f}" for x, y in points)
+    foods = {point: min(.95, cumulative[i + 1] / total) for i, point in enumerate(empty)}
+    maximum = max((d["contributionCount"] for d in data["days"]), default=1) or 1
+
     out = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}" role="img" aria-label="Animated fish eats empty days in {esc(data["login"])} GitHub contribution graph">',
     """<defs>
       <linearGradient id="tank" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#121a46"/><stop offset="1" stop-color="#05141c"/></linearGradient>
@@ -47,17 +46,18 @@ def render(data):
       <clipPath id="clip"><rect width="100%" height="100%" rx="18"/></clipPath>
     </defs><g clip-path="url(#clip)"><rect width="100%" height="100%" fill="url(#tank)"/>"""]
     for i in range(8):
-        x = 25 + (i*127) % (width-40)
+        x = 25 + (i * 127) % (width - 40)
         out.append(f'<circle cx="{x}" cy="270" r="{1.5+i%3*.5}" fill="none" stroke="#bfefff" stroke-opacity=".42"><animate attributeName="cy" values="270;-10" dur="{7+i%4}s" begin="{i*.8}s" repeatCount="indefinite"/></circle>')
-    for col,row,count in days:
-        x,y = GX+col*PITCH, GY+row*PITCH
-        shade = ["#27324a","#426511","#679719","#9ecb28","#d7ff3c"][min(4, 1+int(count/maximum*4))] if count else "#fff"
+    for col, row, count in days:
+        x, y = GX + col * PITCH, GY + row * PITCH
+        shade = ["#27324a", "#426511", "#679719", "#9ecb28", "#d7ff3c"][min(4, 1 + int(count / maximum * 4))] if count else "#fff"
         opacity = ".95" if count else ".09"
         out.append(f'<rect x="{x}" y="{y}" width="{CELL}" height="{CELL}" rx="3" fill="{shade}" fill-opacity="{opacity}"/>')
-    for point,arrival in foods.items():
-        x,y = center(point)
-        gone = min(arrival+.012,.98)
+    for point, arrival in foods.items():
+        x, y = center(point)
+        gone = min(arrival + .012, .98)
         out.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="2.2" fill="#a8f0ff"><animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;{arrival:.4f};{gone:.4f};.99;1" dur="{duration:.2f}s" repeatCount="indefinite"/></circle>')
+
     fish = ('<polygon points="-15,0 -31,-12 -28,0 -31,12" fill="#ff8b42">'
             '<animateTransform attributeName="transform" type="rotate" values="-12 -15 0;12 -15 0;-12 -15 0" dur=".65s" repeatCount="indefinite"/></polygon>'
             '<ellipse cx="-1" cy="0" rx="17" ry="10" fill="url(#fishbody)"/>'
@@ -68,7 +68,7 @@ def render(data):
             f'<text x="{width-GX}" y="34" text-anchor="end" font-family="monospace" font-size="11" fill="#9aa8ce">the fish snacks only on empty days · commits stay untouched</text>',
             f'<text x="{GX}" y="244" font-family="monospace" font-size="11" fill="#9aa8ce">{active} active days · {data["total"]:,} contributions · {len(empty)} empty days</text>',
             f'<text x="{width-GX}" y="244" text-anchor="end" font-family="monospace" font-size="10" fill="#68779f">updated daily · @{esc(data["login"])}</text>',
-            '</g><rect x=".75" y=".75" width="{width-1.5}" height="{height-1.5}" rx="18" fill="none" stroke="#fff" stroke-opacity=".14"/></svg>']
+            f'</g><rect x=".75" y=".75" width="{width-1.5}" height="{height-1.5}" rx="18" fill="none" stroke="#fff" stroke-opacity=".14"/></svg>']
     return "".join(out)
 
 

@@ -39,5 +39,6 @@ jobs:
             echo "Visuals are already current."
           else
             git commit -m "chore: refresh contribution city and fish"
+            git pull --rebase origin main
             git push
           fi
