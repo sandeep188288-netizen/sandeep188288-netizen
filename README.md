@@ -136,23 +136,21 @@
 
 ### Contribution Activity & Streak
 <p align="center">
-  <img src="./profile/city-3d.svg" width="100%" alt="Animated 3D contribution city generated from my real GitHub contribution history"/>
+  <img src="./profile/city-3d.svg" width="100%" alt="Large animated colorful 3D contribution city generated from my real GitHub contribution history" style="display:block;max-width:100%;height:auto;"/>
 </p>
 
 ### Contribution Trend
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/momentum.dark.svg"/>
-  <img alt="GitHub contribution activity trend" src="./assets/momentum.light.svg" width="100%"/>
-</picture>
+<p align="center">
+  <img src="./profile/momentum.svg" width="100%" alt="Monthly contribution trend generated from my real GitHub contribution history"/>
+</p>
 
 ### Commit Activity
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/cadence.dark.svg"/>
-  <img alt="Commit activity by day and time" src="./assets/cadence.light.svg" width="100%"/>
-</picture>
+<p align="center">
+  <img src="./assets/cadence.dark.svg" width="100%" alt="Commit activity by weekday and hour, based on real commit history" style="display:block;max-width:100%;height:auto;"/>
+</p>
 
 <p align="center">
-  <img src="./profile/fish.svg" width="100%" alt="Animated fish swimming through the GitHub contribution calendar and eating only empty days"/>
+  <img src="./profile/fish.svg" width="100%" alt="Animated fish swimming through the GitHub contribution calendar and eating only empty days" style="display:block;max-width:100%;height:auto;"/>
 </p>
 
 ### Top Repositories
